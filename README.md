@@ -72,5 +72,15 @@ Before building any PivotTable, the following checks were performed on `Sales_Da
 2. Go to the `Sales_Dashboard` sheet.
 3. Use the Slicers (Region, Product Category, Sales Channel) and the Timeline (Date) to filter the dashboard interactively — all charts and KPIs update automatically.
 
+
+## Dashboard Preview
+
+### Sales Dashboard
+![Sales Dashboard](images/sales-dashboard.png)
+
+### Dashboard Plan
+![Dashboard Plan](images/dashboard-plan.png)
+
+
 ## Author
 Vaishali Chauhan
